@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>商品详情 · 校易集</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="detail">
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo"><span class="logo-mark">易</span><span>校易集<small>CAMPUS BAZAAR</small></span></a>
+      <nav class="nav">
+        <a href="index.html">网站首页</a>
+        <a href="goods.html">二手集市</a>
+        <a href="publish.html">发布闲置</a>
+        <a href="detail.html" class="active">商品详情</a>
+      </nav>
+      <div class="header-actions">
+        <a href="goods.html" class="btn btn-ghost">♡ 我的收藏</a>
+        <a href="publish.html" class="btn btn-primary">免费发布 +</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="section" style="padding-top:30px">
+    <div class="container">
+      <div class="breadcrumb"><a href="index.html">首页</a> / <a href="goods.html">二手集市</a> / 商品详情</div>
+
+      <div class="detail-layout" id="detailWrap">
+        <!-- 商品图片区 -->
+        <div>
+          <img class="detail-main-img" id="dImg" src="assets/images/bike.png" alt="商品图片">
+          <div class="thumbs">
+            <img class="active" id="thumbMain" src="assets/images/bike.png" alt="缩略图1">
+            <img id="thumb2" src="assets/images/books.png" alt="缩略图2">
+            <img id="thumb3" src="assets/images/books.png" alt="缩略图3">
+          </div>
+        </div>
+
+        <!-- 商品信息区 -->
+        <div class="detail-info">
+          <span class="tag d-tag" id="dTag">热卖</span>
+          <h1 id="dTitle">商品标题</h1>
+          <div class="detail-price-box">
+            <span class="price" id="dPrice"><small>¥</small>0</span>
+            <span class="origin" id="dOrigin">原价 ¥0</span>
+          </div>
+          <div class="detail-meta">
+            <div><span>商品分类：</span><b id="dCat">—</b></div>
+            <div><span>商品成色：</span><b id="dCond">—</b></div>
+            <div><span>所在校区：</span><b id="dCampus">—</b></div>
+            <div><span>浏览热度：</span><b id="dViews">—</b></div>
+          </div>
+          <p class="detail-desc" id="dDesc">商品描述信息…</p>
+          <div class="detail-actions">
+            <button class="btn btn-primary" id="dBuyBtn">立即求购</button>
+            <button class="btn btn-orange" id="dFavBtn">♡ 收藏</button>
+          </div>
+          <div class="seller-card">
+            <div class="seller-avatar" id="dSellerAvatar">卖</div>
+            <div><div class="sname" id="dSellerName">卖家昵称</div><div class="sinfo" id="dSellerInfo">校园认证用户</div></div>
+            <button class="btn btn-ghost" id="dContactBtn">联系卖家</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- 相关推荐 -->
+      <section style="margin-top:56px">
+        <div class="section-head"><div><div class="section-title">相关<span>推荐</span></div><div class="section-desc">你可能还喜欢这些宝贝</div></div><a href="goods.html" class="section-more">逛更多 →</a></div>
+        <div class="goods-grid" id="relatedGoods"></div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div><h4>校易集 · CAMPUS BAZAAR</h4><p>专注校园二手交易，让闲置流动起来。<br>这是一个基于 HTML5 + CSS3 构建的 Web 课程设计作品。</p></div>
+        <div><h4>快速导航</h4><a href="index.html">网站首页</a><a href="goods.html">二手集市</a><a href="publish.html">发布闲置</a><a href="detail.html">商品详情</a></div>
+        <div><h4>温馨提示</h4><p>交易请注意核实商品信息，建议校园内当面验货。请勿私下转账给陌生人，谨防诈骗。</p></div>
+      </div>
+      <div class="footer-bottom">© 2026 校易集 · Web编程基础课程设计 · 仅供学习交流使用</div>
+    </div>
+  </footer>
+
+  <button id="backTop" title="返回顶部">↑</button>
+  <div id="toast"></div>
+  <script src="js/app.js"></script>
+</body>
+</html>

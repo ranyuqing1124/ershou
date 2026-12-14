@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>校易集 · 校园二手交易网站 - 首页</title>
+  <meta name="description" content="校易集——专注校园二手交易，让闲置流动起来，让 recycling 成为一种生活方式。">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="home">
+
+  <!-- ========== 顶部导航 ========== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">
+        <span class="logo-mark">易</span>
+        <span>校易集<small>CAMPUS BAZAAR</small></span>
+      </a>
+      <nav class="nav">
+        <a href="index.html" class="active">网站首页</a>
+        <a href="goods.html">二手集市</a>
+        <a href="publish.html">发布闲置</a>
+        <a href="detail.html">商品详情</a>
+      </nav>
+      <div class="header-actions">
+        <a href="goods.html" class="btn btn-ghost">我的收藏</a>
+        <a href="publish.html" class="btn btn-primary">免费发布 +</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ========== Banner 主视觉 ========== -->
+  <section class="hero">
+    <div class="container">
+      <h1>让闲置流动，让校园更<em>绿色</em><br>你的旧物，是别人的心头好</h1>
+      <p class="sub">校易集——专为在校大学生打造的二手交易平台。教材、数码、单车、生活好物，一键发布、安全交易，让每一件物品焕发第二春。</p>
+      <form class="hero-search" id="heroSearchForm">
+        <input type="text" id="heroKeyword" placeholder="搜索你想要的宝贝，例如：自行车、教材、耳机…">
+        <button type="submit" class="btn btn-orange">搜索宝贝</button>
+      </form>
+      <div class="hero-buttons">
+        <a href="goods.html" class="btn btn-primary btn-lg">去逛逛二手集市 →</a>
+        <a href="publish.html" class="btn btn-orange btn-lg">我要发布闲置</a>
+      </div>
+      <div class="hero-stats">
+        <div><div class="num">2,860+</div><div class="label">在售宝贝</div></div>
+        <div><div class="num">1,200+</div><div class="label">校园用户</div></div>
+        <div><div class="num">98%</div><div class="label">好评交易</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 商品分类 ========== -->
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <div class="section-title">按<span>分类</span>找宝贝</div>
+          <div class="section-desc">覆盖校园生活的方方面面，总有一款适合你</div>
+        </div>
+        <a href="goods.html" class="section-more">查看全部 →</a>
+      </div>
+      <div class="categories">
+        <a href="goods.html?category=教材书籍" class="category-item"><div class="category-icon">📚</div><div class="name">教材书籍</div><div class="count">820 件</div></a>
+        <a href="goods.html?category=数码电子" class="category-item"><div class="category-icon">🎧</div><div class="name">数码电子</div><div class="count">650 件</div></a>
+        <a href="goods.html?category=自行车" class="category-item"><div class="category-icon">🚲</div><div class="name">自行车</div><div class="count">310 件</div></a>
+        <a href="goods.html?category=生活用品" class="category-item"><div class="category-icon">💡</div><div class="name">生活用品</div><div class="count">540 件</div></a>
+        <a href="goods.html?category=运动户外" class="category-item"><div class="category-icon">🏀</div><div class="name">运动户外</div><div class="count">280 件</div></a>
+        <a href="goods.html" class="category-item"><div class="category-icon">🎁</div><div class="name">其他好物</div><div class="count">260 件</div></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 热门商品 ========== -->
+  <section class="section" style="padding-top:0">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <div class="section-title">本周<span>热门</span>推荐</div>
+          <div class="section-desc">同学们都在淘的好东西，手慢无哦</div>
+        </div>
+        <a href="goods.html" class="section-more">查看更多 →</a>
+      </div>
+      <div class="goods-grid" id="hotGoods"></div>
+    </div>
+  </section>
+
+  <!-- ========== HTML5 视频展示区（加分项） ========== -->
+  <section class="section video-band">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <div class="section-title">认识<span>校易集</span></div>
+          <div class="section-desc">一段短片，带你了解我们的校园二手循环计划</div>
+        </div>
+      </div>
+      <div class="video-grid">
+        <div class="video-frame">
+          <!-- HTML5 video 元素：支持 controls 控制条、poster 封面、autoplay 静音自动播放 -->
+          <video controls muted loop playsinline poster="assets/images/hero-campus.png" preload="metadata">
+            <source src="assets/video/promo.mp4" type="video/mp4">
+            您的浏览器不支持 HTML5 视频播放，请更换现代浏览器。
+          </video>
+        </div>
+        <div>
+          <ul class="video-points">
+            <li data-n="1"><b>低碳环保</b>让闲置商品重新流转，减少浪费，践行绿色校园理念。</li>
+            <li data-n="2"><b>价格实惠</b>学生之间直接交易，去掉中间环节，好物低价淘。</li>
+            <li data-n="3"><b>同校可信</b>校园认证用户，当面验货交易，安全又放心。</li>
+          </ul>
+          <a href="goods.html" class="btn btn-orange btn-lg" style="margin-top:14px">立即开始淘宝 →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 平台优势 ========== -->
+  <section class="section">
+    <div class="container">
+      <div class="section-head" style="justify-content:center;text-align:center">
+        <div>
+          <div class="section-title">为什么选择<span>校易集</span></div>
+          <div class="section-desc">专为校园场景设计，让二手交易更简单</div>
+        </div>
+      </div>
+      <div class="features">
+        <div class="feature"><div class="fi">🎓</div><h3>校园专属</h3><p>仅限本校学生认证使用，交易对象真实可靠，同校当面交易更安心。</p></div>
+        <div class="feature"><div class="fi">⚡</div><h3>发布便捷</h3><p>三步即可发布闲置，支持图片上传与表单智能校验，操作零门槛。</p></div>
+        <div class="feature"><div class="fi">💚</div><h3>绿色循环</h3><p>让闲置物品流动起来，节约资源、减少碳排放，做有意义的环保小事。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CTA 横幅 ========== -->
+  <div class="container">
+    <div class="cta-band">
+      <div><h2>有闲置？别浪费！</h2><p>动动手指发布出来，既能回血，又能帮到同学。</p></div>
+      <a href="publish.html" class="btn btn-lg" style="background:#fff;color:var(--green)">马上发布闲置 →</a>
+    </div>
+  </div>
+
+  <!-- ========== 页脚 ========== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4>校易集 · CAMPUS BAZAAR</h4>
+          <p>专注校园二手交易，让闲置流动起来。<br>这是一个基于 HTML5 + CSS3 构建的 Web 课程设计作品。</p>
+        </div>
+        <div><h4>快速导航</h4><a href="index.html">网站首页</a><a href="goods.html">二手集市</a><a href="publish.html">发布闲置</a><a href="detail.html">商品详情</a></div>
+        <div><h4>温馨提示</h4><p>交易请注意核实商品信息，建议校园内当面验货。请勿私下转账给陌生人，谨防诈骗。</p></div>
+      </div>
+      <div class="footer-bottom">© 2026 校易集 · Web编程基础课程设计 · 仅供学习交流使用</div>
+    </div>
+  </footer>
+
+  <button id="backTop" title="返回顶部">↑</button>
+  <div id="toast"></div>
+  <script src="js/app.js"></script>
+</body>
+</html>

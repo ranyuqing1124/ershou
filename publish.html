@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>发布闲置 · 校易集</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="publish">
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo"><span class="logo-mark">易</span><span>校易集<small>CAMPUS BAZAAR</small></span></a>
+      <nav class="nav">
+        <a href="index.html">网站首页</a>
+        <a href="goods.html">二手集市</a>
+        <a href="publish.html" class="active">发布闲置</a>
+        <a href="detail.html">商品详情</a>
+      </nav>
+      <div class="header-actions">
+        <a href="goods.html" class="btn btn-ghost">♡ 我的收藏</a>
+        <a href="publish.html" class="btn btn-primary">免费发布 +</a>
+      </div>
+    </div>
+  </header>
+
+  <section class="page-head">
+    <div class="container">
+      <div class="breadcrumb"><a href="index.html">首页</a> / 发布闲置</div>
+      <h1>发布闲置</h1>
+      <p>填写商品信息，让闲置找到新主人（信息仅保存在你的浏览器本地）</p>
+    </div>
+  </section>
+
+  <main class="section" style="padding-top:30px">
+    <div class="container">
+      <div class="form-layout">
+
+        <!-- 发布表单 -->
+        <form class="form-card" id="publishForm" novalidate>
+          <h2>填写商品信息</h2>
+          <p>带 <span style="color:#f05252">*</span> 为必填项，请如实填写</p>
+
+          <div class="form-group" id="pTitle">
+            <label>商品标题 <span class="req">*</span></label>
+            <input type="text" name="title" id="pTitleInput" placeholder="例如：九成新高等数学教材，字迹清晰">
+            <div class="error-msg">标题至少 2 个字</div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group" id="pCat">
+              <label>商品分类 <span class="req">*</span></label>
+              <select id="pCatInput">
+                <option value="">请选择分类</option>
+                <option>教材书籍</option><option>数码电子</option><option>自行车</option>
+                <option>生活用品</option><option>运动户外</option>
+              </select>
+              <div class="error-msg">请选择分类</div>
+            </div>
+            <div class="form-group" id="pPrice">
+              <label>转让价格（元） <span class="req">*</span></label>
+              <input type="number" id="pPriceInput" min="1" placeholder="例如：35">
+              <div class="error-msg">请输入正确的价格</div>
+            </div>
+          </div>
+
+          <div class="form-group" id="pCond">
+            <label>商品成色 <span class="req">*</span></label>
+            <select id="pCondInput">
+              <option value="">请选择成色</option>
+              <option>全新</option><option>九五新</option><option>九成新</option><option>八成新</option><option>七成新</option>
+            </select>
+            <div class="error-msg">请选择成色</div>
+          </div>
+
+          <div class="form-group" id="pDesc">
+            <label>商品描述 <span class="req">*</span></label>
+            <textarea id="pDescInput" placeholder="介绍商品的使用情况、购买渠道、转让原因等，描述越详细越快卖出～"></textarea>
+            <div class="error-msg">描述至少 5 个字</div>
+          </div>
+
+          <div class="form-group" id="pContact">
+            <label>联系方式 <span class="req">*</span></label>
+            <input type="text" id="pContactInput" placeholder="例如：微信 xyj2026 或 宿舍电话">
+            <div class="error-msg">请填写联系方式（至少3个字）</div>
+          </div>
+
+          <div class="form-group">
+            <label>商品图片（可选）</label>
+            <label class="upload-box" for="coverInput">
+              <div class="ui">📷</div>
+              <div>点击上传商品图片</div>
+              <div class="form-tip">支持 JPG / PNG，图片会保存在本地浏览器中</div>
+            </label>
+            <input type="file" id="coverInput" accept="image/*" style="display:none">
+            <img id="previewImg" alt="图片预览">
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-block btn-lg">确认发布</button>
+        </form>
+
+        <!-- 侧栏说明 -->
+        <aside>
+          <div class="side-card">
+            <h3>发布小指南</h3>
+            <p>简单几步，快速发布你的闲置</p>
+            <ol class="guide">
+              <li data-n="1">填写吸引人的商品标题，突出品牌和成色</li>
+              <li data-n="2">选择合适的分类，方便买家筛选找到</li>
+              <li data-n="3">上传清晰实物图，如实描述商品状况</li>
+              <li data-n="4">填写联系方式，提交后即可在集市查看</li>
+            </ol>
+          </div>
+          <div class="side-card" style="margin-top:20px">
+            <h3>关于本地存储</h3>
+            <p>本页面使用 HTML5 的 localStorage 技术保存你发布的商品和收藏。</p>
+            <div class="notice">💡 数据保存在当前浏览器中。清除浏览器数据或更换浏览器后，发布的商品将不会显示。课程演示 purposes 下可正常使用。</div>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div><h4>校易集 · CAMPUS BAZAAR</h4><p>专注校园二手交易，让闲置流动起来。<br>这是一个基于 HTML5 + CSS3 构建的 Web 课程设计作品。</p></div>
+        <div><h4>快速导航</h4><a href="index.html">网站首页</a><a href="goods.html">二手集市</a><a href="publish.html">发布闲置</a><a href="detail.html">商品详情</a></div>
+        <div><h4>温馨提示</h4><p>交易请注意核实商品信息，建议校园内当面验货。请勿私下转账给陌生人，谨防诈骗。</p></div>
+      </div>
+      <div class="footer-bottom">© 2026 校易集 · Web编程基础课程设计 · 仅供学习交流使用</div>
+    </div>
+  </footer>
+
+  <button id="backTop" title="返回顶部">↑</button>
+  <div id="toast"></div>
+  <script src="js/app.js"></script>
+</body>
+</html>

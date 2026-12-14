@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>二手集市 · 校易集</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="goods">
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo"><span class="logo-mark">易</span><span>校易集<small>CAMPUS BAZAAR</small></span></a>
+      <nav class="nav">
+        <a href="index.html">网站首页</a>
+        <a href="goods.html" class="active">二手集市</a>
+        <a href="publish.html">发布闲置</a>
+        <a href="detail.html">商品详情</a>
+      </nav>
+      <div class="header-actions">
+        <a href="goods.html" class="btn btn-ghost">♡ 我的收藏</a>
+        <a href="publish.html" class="btn btn-primary">免费发布 +</a>
+      </div>
+    </div>
+  </header>
+
+  <section class="page-head">
+    <div class="container">
+      <div class="breadcrumb"><a href="index.html">首页</a> / 二手集市</div>
+      <h1>二手集市</h1>
+      <p>在这里淘宝贝，搜索、筛选、收藏，发现属于你的校园好物</p>
+    </div>
+  </section>
+
+  <main class="section" style="padding-top:28px">
+    <div class="container">
+
+      <!-- 筛选栏：静态结构 + JS 动态渲染 -->
+      <div class="filter-bar">
+        <div class="filter-row">
+          <span class="filter-label">商品分类</span>
+          <div class="filter-chips">
+            <button class="chip active" data-cat="全部">全部</button>
+            <button class="chip" data-cat="教材书籍">教材书籍</button>
+            <button class="chip" data-cat="数码电子">数码电子</button>
+            <button class="chip" data-cat="自行车">自行车</button>
+            <button class="chip" data-cat="生活用品">生活用品</button>
+            <button class="chip" data-cat="运动户外">运动户外</button>
+          </div>
+        </div>
+        <div class="filter-row">
+          <span class="filter-label">搜索排序</span>
+          <div class="search-box">
+            <input type="text" id="searchInput" placeholder="输入商品名称或分类关键词…">
+            <button class="btn btn-primary" id="searchBtn">搜索</button>
+          </div>
+          <select class="sort-select" id="sortSelect">
+            <option value="default">综合排序</option>
+            <option value="priceAsc">价格从低到高</option>
+            <option value="priceDesc">价格从高到低</option>
+            <option value="hot">人气最热</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="result-info">
+        <div>共找到 <b id="resultCount">0</b> 件宝贝</div>
+        <div>提示：点击商品卡片右下角 ♡ 可收藏商品</div>
+      </div>
+
+      <div class="goods-grid" id="goodsGrid"></div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div><h4>校易集 · CAMPUS BAZAAR</h4><p>专注校园二手交易，让闲置流动起来。<br>这是一个基于 HTML5 + CSS3 构建的 Web 课程设计作品。</p></div>
+        <div><h4>快速导航</h4><a href="index.html">网站首页</a><a href="goods.html">二手集市</a><a href="publish.html">发布闲置</a><a href="detail.html">商品详情</a></div>
+        <div><h4>温馨提示</h4><p>交易请注意核实商品信息，建议校园内当面验货。请勿私下转账给陌生人，谨防诈骗。</p></div>
+      </div>
+      <div class="footer-bottom">© 2026 校易集 · Web编程基础课程设计 · 仅供学习交流使用</div>
+    </div>
+  </footer>
+
+  <button id="backTop" title="返回顶部">↑</button>
+  <div id="toast"></div>
+  <script src="js/app.js"></script>
+</body>
+</html>
